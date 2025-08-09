@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+  <!-- Spanish Pages -->
+  <url>
+    <loc>https://electricityglobal.net/es</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/es/luma</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/luma"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/luma"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/es/paneles-solares</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/solar-panels"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/paneles-solares"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/es/generadores</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/generators"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/generadores"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/es/empresas</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/companies"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/empresas"/>
+  </url>
+  
+  <url>
+    <loc>https://electricglobal.info/es/calcular-ahorros</loc>
+    <lastmod>2024-08-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricglobal.info/en/calculate-savings"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricglobal.info/es/calcular-ahorros"/>
+  </url>
+  
+  <!-- English Pages -->
+  <url>
+    <loc>https://electricityglobal.net/en</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/en/luma</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/luma"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/luma"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/en/solar-panels</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/solar-panels"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/paneles-solares"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/en/generators</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/generators"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/generadores"/>
+  </url>
+  
+  <url>
+    <loc>https://electricityglobal.net/en/companies</loc>
+    <lastmod>2024-01-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricityglobal.net/en/companies"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricityglobal.net/es/empresas"/>
+  </url>
+  
+  <url>
+    <loc>https://electricglobal.info/en/calculate-savings</loc>
+    <lastmod>2024-08-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://electricglobal.info/en/calculate-savings"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://electricglobal.info/es/calcular-ahorros"/>
+  </url>
+  
+</urlset>
